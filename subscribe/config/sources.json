@@ -8,6 +8,9 @@
   ],
   "sunmiao": [
    "https://sunmiao4458.github.io/free-proxy-airport/clash.yaml"
+  ],
+  "nodesradar": [
+   "https://radarhub.top/clash.yaml"
   ]
  },
  "github": {
@@ -151,6 +154,18 @@
    "list": "https://free.telefly.cc/",
    "article": "/share/\\d{6}/\\w+$",
    "sort": "date_desc"
+  },
+  {
+   "name": "clashnodev2ray",
+   "list": "https://clashnodev2ray.github.io/",
+   "article": "/20\\d\\d/\\d\\d/\\d\\d/free-ssr-node/?$",
+   "sort": "date_desc"
+  },
+  {
+   "name": "v2clashblog",
+   "list": "https://v2clash.blog/",
+   "article": "/index.php/archives/\\d+/?$",
+   "sort": "number_desc"
   }
  ]
 }
